@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Zombz Royale</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="game-container">
+    <canvas id="game-canvas" width="400" height="700"></canvas>
+    <div id="ui">
+      <div id="hud">
+        <div id="health-bar">
+          <div id="health-inner"></div>
+        </div>
+        <div id="score">Score: 0</div>
+        <div id="inventory"></div>
+      </div>
+      <div id="mobile-controls">
+        <button class="move-btn" id="up-btn">▲</button>
+        <button class="move-btn" id="left-btn">◀</button>
+        <button class="move-btn" id="down-btn">▼</button>
+        <button class="move-btn" id="right-btn">▶</button>
+        <button id="shoot-btn">🔥</button>
+        <button id="switch-btn">🔄</button>
+        <button id="open-btn">🗝️</button>
+        <button id="reload-btn">🔫</button>
+      </div>
+    </div>
+    <div id="game-over" style="display:none;">
+      <h2>GAME OVER</h2>
+      <p id="final-score"></p>
+      <button id="restart-btn">Restart</button>
+    </div>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>
